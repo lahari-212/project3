@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SmartKisan</title>
+
+<style>
+*{ box-sizing:border-box; font-family: Arial, sans-serif; }
+body{ margin:0; background:#f2f3f5; }
+
+header{
+    background:#2e7d32;
+    color:white;
+    padding:15px;
+    text-align:center;
+    font-size:26px;
+    font-weight:bold;
+}
+
+nav{
+    display:flex;
+    background:#388e3c;
+}
+
+nav a{
+    flex:1;
+    text-align:center;
+    padding:12px;
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+}
+
+#searchBox{
+    flex:1;
+    padding:8px;
+    border:none;
+    outline:none;
+}
+
+nav a:hover{
+    background:#2e7d32;
+}
+
+.slider{
+    width:100%;
+    height:250px;
+    overflow:hidden;
+}
+
+.slider img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+/* Category Bar */
+.categories{
+    display:flex;
+    overflow-x:auto;
+    gap:20px;
+    padding:15px;
+    background:white;
+}
+
+.cat{
+    min-width:120px;
+    text-align:center;
+    cursor:pointer;
+}
+
+.cat img{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    object-fit:cover;
+    transition: 0.3s;
+}
+
+/* ✅ CATEGORY IMAGE HOVER */
+.cat:hover img{
+    transform: scale(1.1);
+    filter: brightness(1.1);
+}
+
+.section{ padding:20px; }
+
+.cards{
+    display:grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap:15px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    padding:10px;
+    text-align:center;
+    cursor:pointer;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card img{
+    width:100%;
+    height:130px;
+    object-fit:cover;
+    border-radius:8px;
+    transition: 0.3s;
+}
+
+/* ✅ PRODUCT IMAGE HOVER */
+.card:hover img{
+    transform: scale(1.08);
+    filter: brightness(1.1);
+}
+
+/* Already existing hover */
+.card:hover{
+    transform: scale(1.03);
+}
+</style>
+</head>
+
+<body>
+
+<header>🌾 SmartKisan</header>
+
+<nav>
+    <a href="#">Home</a>
+    <input type="text" id="searchBox" placeholder="Search products...">
+    <a href="#">Orders</a>
+    <a href="profile.html">Profile</a>
+</nav>
+
+<!-- Slider -->
+<div class="slider">
+    <img src="https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&w=1500&q=80">
+</div>
+
+<!-- Categories Bar -->
+<div class="categories">
+    <div class="cat">
+      <a href="pulses.html"><img src="https://cdn.pixabay.com/photo/2016/03/05/19/02/beans-1238251_1280.jpg"></a>  
+        <p>Pulses</p>
+    </div>
+    <div class="cat">
+        <a href="vegetables.html"><img src="images/vegetables.webp"></a>
+        <p>Vegetables</p>
+    </div>
+    <div class="cat">
+        <a href="fruits.html"><img src="https://cdn.pixabay.com/photo/2017/01/20/15/06/oranges-1995056_1280.jpg"></a>
+        <p>Fruits</p>
+    </div>
+    <div class="cat">
+        <a href="grains.html"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMLxMeyldtvjloGJtmy6VEnEGrXLi8L4pPlg&s"></a>
+        <p>Grains</p>
+    </div>
+</div>
+
+<!-- Pulses -->
+<div class="section">
+<h2>Pulses</h2>
+<div class="cards">
+<div class="card" data-name="toor dal"><a href="toordal.html"><img src="https://chakkiwalle.com/cdn/shop/files/1588344248_toor-dal.jpg?v=1708599736"></a><p>Toor Dal</p></div>
+<div class="card" data-name="moong dal"><a href="moongdal.html"><img src="images/moongdal.webp"></a><p>Moong Dal</p></div>
+<div class="card" data-name="chana dal"><a href="chanadal.html"><img src="images/ChanaDal.webp"></a><p>Chana Dal</p></div>
+</div>
+</div>
+
+<!-- Vegetables -->
+<div class="section">
+<h2>Vegetables</h2>
+<div class="cards">
+<div class="card" data-name="tomato"><a href="tomato.html"><img src="images/tomato.jpeg"></a><p>Tomato</p></div>
+<div class="card" data-name="potato"><a href="potato.html"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX85DtB5pIXw0MmQojQMCdVYbTmw28hWwywg&s"></a><p>Potato</p></div>
+<div class="card" data-name="onion"><a href="onion.html"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKZT9UOP2UE-VQ9KNKJwMCdkUEaTp-GDKuAg&s"></a><p>Onion</p></div>
+</div>
+</div>
+
+<!-- Grains -->
+<div class="section">
+<h2>Grains</h2>
+<div class="cards">
+<div class="card" data-name="wheat"><a href="wheat.html"><img src="https://cdn.britannica.com/80/157180-050-7B906E02/Heads-wheat-grains.jpg"></a><p>Wheat</p></div>
+<div class="card" data-name="rice"><a href="rice.html"><img src="images/rice.webp"></a><p>Rice</p></div>
+</div>
+</div>
+
+<!-- Fruits -->
+<div class="section">
+<h2>Fruits</h2>
+<div class="cards">
+<div class="card" data-name="apple"><a href="apple.html"><img src="https://cdn.pixabay.com/photo/2016/01/05/13/58/apple-1122537_1280.jpg"></a><p>Apple</p></div>
+<div class="card" data-name="banana"><a href="banana.html"><img src="images/banana.webp"></a><p>Banana</p></div>
+</div>
+</div>
+
+<!-- SEARCH SCRIPT -->
+<script>
+const searchBox = document.getElementById("searchBox");
+
+searchBox.addEventListener("keyup", function() {
+    let value = searchBox.value.toLowerCase();
+
+    document.querySelectorAll(".section").forEach(section => {
+        let cards = section.querySelectorAll(".card");
+        let anyVisible = false;
+
+        cards.forEach(card => {
+            let name = card.getAttribute("data-name");
+
+            if (name.includes(value)) {
+                card.style.display = "block";
+                anyVisible = true;
+            } else {
+                card.style.display = "none";
+            }
+        });
+
+        if (anyVisible || value === "") {
+            section.style.display = "block";
+        } else {
+            section.style.display = "none";
+        }
+    });
+});
+</script>
+
+</body>
+</html>

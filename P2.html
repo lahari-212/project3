@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Farmer Signup</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: url("https://images.unsplash.com/photo-1592079927431-3f8ced0dacc6?fm=jpg&q=60&w=3000&auto=format&fit=crop") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Signup box */
+.signup {
+    width: 100%;
+    max-width: 400px;
+    padding: 25px;
+    border-radius: 12px;
+
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+
+    color: #000;
+}
+
+.signup h3 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #43a047;
+}
+
+/* Responsive tweaks */
+@media (max-width: 480px) {
+    .signup {
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    input, button {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="signup">
+    <u><h3>Farmer Signup</h3></u>
+
+    
+
+    <input type="text" id="fname" placeholder="Enter First Name">
+    <input type="email" id="email" placeholder="Enter Email">
+    <input type="password" id="password" placeholder="Enter Password">
+    <input type="password" id="cpassword" placeholder="Confirm Password">
+    <input type="tel" id="pnumber" placeholder="Enter Phone Number">
+    <input type="text" id="loc" placeholder="Enter Location">
+
+    <button onclick="goDashboard()">Submit</button>
+</div>
+
+<script>
+function goDashboard(){
+
+    let name = document.getElementById("fname").value;
+    let email = document.getElementById("email").value;
+    let phone = document.getElementById("pnumber").value;
+    let location = document.getElementById("loc").value;
+    let pass = document.getElementById("password").value;
+    let cpass = document.getElementById("cpassword").value;
+
+    // Simple validation
+    if(name=="" || email=="" || phone=="" || location=="" || pass==""){
+        alert("Please fill all fields");
+        return;
+    }
+
+    if(pass !== cpass){
+        alert("Passwords do not match");
+        return;
+    }
+
+    // Save user data
+    localStorage.setItem("name", name);
+    localStorage.setItem("email", email);
+    localStorage.setItem("phone", phone);
+    localStorage.setItem("location", location);
+
+    // Go to main page
+    window.location.href = "P3.html";
+}
+</script>
+
+</body>
+</html>

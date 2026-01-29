@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SmartKisan</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            height: 100vh;
+            background: url("https://thumbs.dreamstime.com/b/male-farmer-showcases-healthy-soil-his-field-sunset-emphasizing-importance-organic-farming-male-farmer-330555795.jpg") no-repeat center center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .overlay {
+            background: rgba(0, 0, 0, 0.35);
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        h1 {
+            color: #fff;
+            font-size: 38px;
+            margin-bottom: 40px;
+            background: rgba(0,0,0,0.3);
+            padding: 15px 30px;
+            border-radius: 10px;
+        }
+
+        .btn {
+            width: 220px;
+            padding: 15px;
+            margin: 15px 0;
+            font-size: 20px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            background: #FDDC5C;
+            color: #333;
+            transition: all 0.4s ease;
+        }
+
+        /* Skin tone hover effect */
+        .btn:hover {
+            background: #e2b38a; /* skin tone */
+            color: #000;
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+         .header-text {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #fff;
+    font-size: 36px;
+    background: rgba(0, 0, 0, 0.35);
+    padding: 12px 30px;
+    border-radius: 10px;
+    z-index: 1000;
+}
+    </style>
+</head>
+<body>
+
+<div class="overlay">
+    <h1 class="header-text">Connecting Farmers & Crop Buyers</h1><br><br><br><br><br><br>
+    <button class="btn" onclick="openFarmer()">Farmer</button>
+    <button class="btn">Crop Buyer</button>
+</div>
+<script>
+function openFarmer(){
+    window.location.href="P2.html";
+}
+</script>
+</body>
+</html>

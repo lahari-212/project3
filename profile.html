@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Profile - SmartKisan</title>
+
+<style>
+body{
+    font-family: Arial;
+    background:#f2f3f5;
+    margin:0;
+}
+
+header{
+    background:#2e7d32;
+    color:white;
+    padding:15px;
+    text-align:center;
+    font-size:24px;
+}
+
+.profile-box{
+    max-width:400px;
+    margin:50px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.2);
+}
+
+.profile-box p{
+    font-size:18px;
+    margin:10px 0;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    background:#4caf50;
+    color:white;
+    border:none;
+    border-radius:6px;
+    font-size:16px;
+    cursor:pointer;
+}
+nav{
+    display:flex;
+    background:#388e3c;
+}
+nav a{
+    flex:1;
+    text-align:center;
+    padding:12px;
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+}
+</style>
+</head>
+
+<body>
+    <nav>
+    <a href="P3.html">Home</a>
+    <input type="text" id="searchBox" placeholder="Search products...">
+    <a href="#">Orders</a>
+</nav>
+
+<header>My Profile</header>
+
+<div class="profile-box">
+    <p><b>Name:</b> <span id="pname"></span></p>
+    <p><b>Email:</b> <span id="pemail"></span></p>
+    <p><b>Phone:</b> <span id="pphone"></span></p>
+    <p><b>Location:</b> <span id="plocation"></span></p>
+
+    <button onclick="logout()">Logout</button>
+</div>
+
+<script>
+document.getElementById("pname").innerText = localStorage.getItem("name");
+document.getElementById("pemail").innerText = localStorage.getItem("email");
+document.getElementById("pphone").innerText = localStorage.getItem("phone");
+document.getElementById("plocation").innerText = localStorage.getItem("location");
+
+function logout(){
+    localStorage.clear();
+    window.location.href = "P2.html"; // or login page
+}
+</script>
+
+</body>
+</html>
